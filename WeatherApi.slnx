@@ -1,4 +1,5 @@
 <Solution>
+  <Project Path="WeatherApi.TestClient/WeatherApi.TestClient.csproj" Id="3d19fd84-207f-4894-81da-4c46b17ef839" />
   <Project Path="WeatherApi.unittests/WeatherApi.unittests.csproj" />
   <Project Path="WeatherApi/WeatherApi.csproj" />
 </Solution>
