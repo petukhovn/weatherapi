@@ -24,7 +24,7 @@ namespace WeatherApi.Services
                 return "Invalid JSON measurement.";
             }
 
-            if (measurement is null || string.IsNullOrEmpty(measurement.StationName))
+            if (measurement is null || string.IsNullOrWhiteSpace(measurement.StationName))
                 return "Invalid stationName.";
 
             var originalName = measurement.StationName;
