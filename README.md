@@ -1,4 +1,4 @@
-Prerequisites
+PREREQUISITES
 The following software is required to build and run the Weather API locally:
 •	Windows 10 or Windows 11 (64-bit)
 •	.NET 10 SDK
@@ -19,12 +19,12 @@ Use the default installation options unless you have a specific preference.
 3. Download the source code
 Open PowerShell or Windows Terminal and execute:
 git clone https://github.com/petukhovn/weatherapi.git
-Navigate to the application folder:
-cd weatherapi\WeatherApi
 Alternatively, download the source as a ZIP file from GitHub and extract it to your local PC:
-https://github.com/petukhovn/weatherapi/tree/main/WeatherApi
+https://github.com/petukhovn/weatherapi
 4. Restore dependencies
-In Windows PowerShell from the Weather API project directory, execute:
+In Windows PowerShell navigate to the application folder:
+cd weatherapi\WeatherApi
+From the Weather API project directory, execute:
 dotnet restore
 This downloads the required NuGet packages.
 5. Build the application
